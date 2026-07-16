@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ErgoWork | Top 2 Productivity Boosts of 2026</title>
+    <style>
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+            line-height: 1.6; 
+            max-width: 700px; 
+            margin: 0 auto; 
+            padding: 20px; 
+            color: #2f3542; 
+            background: #f1f2f6; /* Distinct soft slate background */
+        }
+        header { 
+            border-bottom: 2px solid #dfe4ea; 
+            padding-bottom: 10px; 
+            margin-bottom: 30px; 
+        }
+        .logo { 
+            font-weight: bold; 
+            font-size: 24px; 
+            color: #0984e3; /* Distinct royal blue brand color */
+        }
+        .post-meta { 
+            color: #747d8c; 
+            font-size: 14px; 
+        }
+        .listicle-item { 
+            background: #ffffff; /* Contrast white cards against the slate background */
+            border: 1px solid #ced6e0; 
+            padding: 25px; 
+            margin-bottom: 25px; 
+            border-radius: 8px; 
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+        }
+        .btn-buy { 
+            display: inline-block; 
+            background: #2ed573; 
+            color: white; 
+            padding: 10px 20px; 
+            text-decoration: none; 
+            border-radius: 5px; 
+            font-weight: bold; 
+            margin-top: 10px; 
+        }
+        .btn-buy:hover { 
+            background: #26af5f; 
+        }
+        .debug-panel { 
+            background: #2f3542; 
+            color: #a4b0be; 
+            padding: 15px; 
+            border-radius: 5px; 
+            font-family: monospace; 
+            margin-top: 40px; 
+            font-size: 13px; 
+        }
+        .debug-title { 
+            color: #70a1ff; /* Distinct blue title for the logs */
+            font-weight: bold; 
+            margin-bottom: 5px; 
+        }
+    </style>
+
+    <!-- 1. LOAD THE EVERFLOW SDK -->
+    <script type="text/javascript" src="https://www.clik2trk.com/scripts/main.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">💻 ErgoWork Digital</div>
+        <div class="post-meta">Published August 2026 • 4 min read</div>
+    </header>
+
+    <main>
+        <h1>The 2 Workspace Upgrades You Need for Your Home Office in 2026</h1>
+        <p>After testing dozens of ergonomic workspace solutions, these two setup upgrades stood out above the rest for comfort and focus.</p>
+
+        <!-- Listicle Item 1 -->
+        <div class="listicle-item">
+            <h2>1. Lumina Curve Smart Monitor Lightbar</h2>
+            <p>This space-saving, curved lightbar perfectly illuminates your desk space without causing any screen glare or eye strain.</p>
+            <a href="https://christopherchimento.com/code/page/50/mickey-test-latest/" id="button-1" class="btn-buy track-link">Check Deal on Lumina &rarr;</a>
+        </div>
+
+        <!-- Listicle Item 2 -->
+        <div class="listicle-item">
+            <h2>2. ActiveFlow Ergonomic Seat Cushion</h2>
+            <p>Engineered with dynamic pressure-relieving gel, this cushion makes sitting for long design and coding blocks incredibly comfortable.</p>
+            <a href="https://christopherchimento.com/code/page/50/mickey-test-latest/" id="button-2" class="btn-buy track-link">View Pricing Online &rarr;</a>
+        </div>
+    </main>
+
+    <!-- Clear Live Debug Panel -->
+    <div class="debug-panel">
+        <div class="debug-title">[EVERFLOW SDK LIVE LOGS]</div>
+        <div id="debug-log">Checking URL for tracking parameters...</div>
+    </div>
+
+    <!-- 2. THE SINGLE CONTROL SCRIPT (UNTOUCHED) -->
+    <script type="text/javascript">
+        const logDiv = document.getElementById('debug-log');
+        
+        // Target domain/file we want to attach tracking parameters to
+        var siteUrl = "https://christopherchimento.com/code/page/50/mickey-test-latest/"; 
+
+        // Read URL parameters
+        const oid2 = EF.urlParameter('oid2');
+        const affid2 = EF.urlParameter('affid2');
+        const tid = EF.urlParameter('_ef_transaction_id');
+        var elems = document.body.getElementsByTagName("a");
+
+        // Helper to safely append TID
+        function updateUrl(trackingId) {
+            for (var i = 0; i < elems.length; i++) {
+                if (elems[i].href.includes(siteUrl)) {
+                    var url = new URL(elems[i].href);
+                    url.searchParams.set("_ef_transaction_id", trackingId);
+                    elems[i].href = url.href;
+                }
+            }
+        }
+
+        if (tid) {
+            // Checks if TID is in URL (Redirect link)
+            logDiv.innerHTML = `⏳ Redirect link detected (TID: ${tid}). Passing it forward...`;
+            updateUrl(tid);
+        } 
+        else if (oid2 && affid2) {
+            // Check if OID and AFFID are in URL Params and fires click script.
+            logDiv.innerHTML = `⏳ Parameters found (oid2: ${oid2}, affid2: ${affid2}). Firing click to Everflow...`;
+
+            EF.click({
+                offer_id: oid2,
+                affiliate_id: affid2,
+                source_id: EF.urlParameter('source_id'),
+                sub1: EF.urlParameter('sub1'),
+                sub2: EF.urlParameter('sub2'),
+                sub3: EF.urlParameter('sub3'),
+                sub4: EF.urlParameter('sub4'),
+                sub5: EF.urlParameter('sub5'),
+                sub6: EF.urlParameter('sub6'),
+                sub7: EF.urlParameter('sub7'),
+                sub8: EF.urlParameter('sub8'),
+                sub9: EF.urlParameter('sub9'),
+                sub10: EF.urlParameter('sub10'),
+                uid: EF.urlParameter('uid'),
+                transaction_id: EF.urlParameter('_ef_transaction_id'),
+            }).then(function(transactionId) {
+                if (transactionId) {
+                    logDiv.innerHTML = `✅ Everflow Click Tracked!<br>• Generated Transaction ID: <strong style="color:white;">${transactionId}</strong><br>• Links updated dynamically.`;
+                    
+                    // Call our helper function to append URL
+                    updateUrl(transactionId);
+                } else {
+                    logDiv.innerHTML = `⚠️ Click fired, but Everflow didn't return a Transaction ID.`;
+                }
+            });
+        } 
+        else {
+            // Path C: No parameters in URL at all
+            logDiv.innerHTML = `❌ No tracking parameters found. Try adding <strong style="color:white;">?oid2=123&affid2=456</strong> to your URL bar.`;
+        }
+    </script>
+</body>
+</html>
