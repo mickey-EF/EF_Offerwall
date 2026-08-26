@@ -67,10 +67,10 @@
     </style>
 
     <!-- 1. LOAD THE EVERFLOW SDK -->
-    <script
+    <!-- <script
       type="text/javascript"
       src="https://www.clik2trk.com/scripts/main.js"
-    ></script>
+    ></script>-->
 
     <!-- Google Tag Manager header -->
     <script>
@@ -142,13 +142,18 @@
       </div>
     </main>
 
+    <!-- Button to go other page -->
+    <a href="/product.html">
+      <button>Go to Product</button>
+    </a>
+
     <!-- Clear Live Debug Panel -->
     <div class="debug-panel">
       <div class="debug-title">[EVERFLOW SDK LIVE LOGS]</div>
       <div id="debug-log">Checking URL for tracking parameters...</div>
     </div>
 
-    <!-- 2. THE SINGLE CONTROL SCRIPT (UNTOUCHED) -->
+    <!-- 2. THE SINGLE CONTROL SCRIPT (UNTOUCHED) 
     <script type="text/javascript">
       const logDiv = document.getElementById("debug-log");
 
@@ -211,6 +216,6 @@
         // Path C: No parameters in URL at all
         logDiv.innerHTML = `❌ No tracking parameters found. Try adding <strong style="color:white;">?oid2=123&affid2=456</strong> to your URL bar.`;
       }
-    </script>
+    </script>-->
   </body>
 </html>
