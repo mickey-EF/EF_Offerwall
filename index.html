@@ -197,7 +197,19 @@
 
     <!-- Button to go other page -->
     <a href="product.html">
-      <button>Go to Product</button>
+      <button id="my-btn">Go to Product</button>
+
+      <script>
+        document
+          .getElementById("my-btn")
+          .addEventListener("click", function () {
+            window.dataLayer = window.dataLayer || [];
+            dataLayer.push({
+              event: "custom_button_click", // Recommended: add an event key for GTM triggers
+              test_variable: "test",
+            });
+          });
+      </script>
     </a>
 
     <!-- Clear Live Debug Panel -->
